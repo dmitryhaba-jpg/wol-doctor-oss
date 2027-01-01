@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "origin": "synthetic_fixture",
+  "adapter_query": "ok",
+  "powercfg_sleep_query": "ok",
+  "powercfg_armed_query": "unavailable",
+  "fast_startup_registry": "enabled",
+  "adapters": [
+    {"medium": "ethernet", "link": "up", "magic_power": "unknown", "magic_driver": "enabled", "wake_armed": "unknown"},
+    {"medium": "wifi", "link": "down", "magic_power": "unsupported", "magic_driver": "unknown", "wake_armed": "unknown"}
+  ]
+}
