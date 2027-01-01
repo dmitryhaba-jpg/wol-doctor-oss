@@ -1,0 +1,23 @@
+WOL Doctor 0.1.0-alpha | Source: synthetic_fixture
+SYNTHETIC EXAMPLE — not a hardware test.
+Configuration observations are reported by the supplied snapshot, not independently verified.
+Queries: adapters=ok; powercfg /a=ok; wake_armed=unavailable
+
+[UNKNOWN] Adapter 1: WakeOnMagicPacket power-management setting could not be established.
+[OBSERVED] Adapter 1: Standardized driver keyword *WakeOnMagicPacket reports 1 (enabled).
+[UNKNOWN] Adapter 1: No exact adapter-description match was established in wake_armed; absence is inconclusive.
+[CAUTION] Adapter 2: Wi-Fi reported; wireless wake depends on hardware, driver and power state. Check vendor docs.
+[CAUTION] Adapter 2: Link reported down at collection; check the cable/switch if using Ethernet.
+[CAUTION] Adapter 2: Power-management query reports WakeOnMagicPacket unsupported for this adapter.
+[UNKNOWN] Adapter 2: Standardized driver keyword could not be read or was unrecognized; vendor-specific state unknown.
+[UNKNOWN] Adapter 2: No exact adapter-description match was established in wake_armed; absence is inconclusive.
+[CAUTION] HiberbootEnabled registry value is 1; review hybrid shutdown behavior. Effective behavior not verified.
+[UNKNOWN] Firmware, actual sleep state and ability to wake from S5 are not established. Review powercfg /a and firmware locally.
+
+Wake evidence (independent user observations):
+  Packet send: UNKNOWN
+  Packet receipt: UNKNOWN
+  Boot observation: UNKNOWN
+  Cause of wake: UNKNOWN
+
+No network API calls or settings changes. Direct identifiers are not exported. No wake is claimed.
