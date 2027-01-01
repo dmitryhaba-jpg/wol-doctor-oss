@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "origin": "synthetic_fixture",
+  "adapter_query": "unavailable",
+  "powercfg_sleep_query": "unavailable",
+  "powercfg_armed_query": "unavailable",
+  "fast_startup_registry": "unknown",
+  "adapters": []
+}
